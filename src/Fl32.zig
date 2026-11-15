@@ -13,7 +13,7 @@ const Fl32 = @This();
 header: Header,
 data: []f32,
 
-const Header = packed struct {
+const Header = bitpack struct {
     height: u32,
     width: u32,
     num_channels: u32 = 1,

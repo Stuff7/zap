@@ -14,9 +14,9 @@ pub fn Bmp(comptime bpp: u6) type {
 
         pub const Rgb = switch (bpp) {
             1, 4, 8 => union { b: u8, g: u8, r: u8, a: u8 },
-            16 => packed struct { b: u5, g: u5, r: u5, a: u1 },
+            16 => bitpack struct { b: u5, g: u5, r: u5, a: u1 },
             24 => struct { b: u8 align(1), g: u8 align(1), r: u8 align(1), a: u0 align(1) },
-            32 => packed struct { b: u8, g: u8, r: u8, a: u8 },
+            32 => bitpack struct { b: u8, g: u8, r: u8, a: u8 },
             else => unreachable,
         };
 
@@ -65,7 +65,7 @@ pub fn Bmp(comptime bpp: u6) type {
 }
 
 pub const bmp = struct {
-    pub const FileHeader = packed struct {
+    pub const FileHeader = bitpack struct {
         pub const len = @bitSizeOf(FileHeader) / 8;
 
         type: u16 = std.mem.readInt(u16, "BM", .little),
@@ -74,7 +74,7 @@ pub const bmp = struct {
         offset: u32,
     };
 
-    pub const InfoHeader = packed struct {
+    pub const InfoHeader = bitpack struct {
         pub const len = @bitSizeOf(InfoHeader) / 8;
 
         size: u32 = 0,
