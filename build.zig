@@ -9,10 +9,10 @@ pub fn build(b: *std.Build) !void {
 
     const bin_name = "zap";
     const suffix = switch (optimize) {
-        .Debug => "-dbg",
-        .ReleaseFast => "",
-        .ReleaseSafe => "-s",
-        .ReleaseSmall => "-sm",
+        .debug => "-dbg",
+        .fast => "",
+        .safe => "-s",
+        .small => "-sm",
     };
 
     const dep_zut = b.dependency("zut", .{ .target = target, .optimize = optimize });
