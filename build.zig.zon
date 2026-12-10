@@ -5,8 +5,8 @@
     .minimum_zig_version = "0.18.0-dev.1151+8dfb7a7cc",
     .dependencies = .{
         .zut = .{
-            .url = "git+https://github.com/Stuff7/zut#b9ef8ec81bc16cc01e7c5cbb1b0a709a1c36936f",
-            .hash = "zut-1.0.0-5cLvvvGEAAAct57xXL6oQX6qcrEWc9MFbVMHNFxOcntv",
+            .url = "git+https://github.com/Stuff7/zut#11b2688dcc76823e3976ee735f28aa032c989831",
+            .hash = "zut-1.0.0-5cLvvlWIAAATuh5FZfUMyP-6ma4BQ8tfo7fUJdj3Am1m",
         },
     },
     .paths = .{ "build.zig", "build.zig.zon", "src" },
