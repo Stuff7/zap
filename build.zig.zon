@@ -2,7 +2,7 @@
     .name = .zap,
     .fingerprint = 0x8ac41f4ecab2455b,
     .version = "0.1.0",
-    .minimum_zig_version = "0.18.0-dev.1151+8dfb7a7cc",
+    .minimum_zig_version = "0.18.0-dev.1708+99ab0934a",
     .dependencies = .{
         .zut = .{
             .url = "git+https://github.com/Stuff7/zut#f1d9642eedfe3b3d104ffe4250bb4c97379e136a",
