@@ -15,7 +15,7 @@ pub fn build(b: *std.Build) !void {
         .small => "-sm",
     };
 
-    const dep_zut = b.dependency("zut", .{ .target = target, .optimize = optimize });
+    const dep_zut = b.dependencyCanonical("zut", .{ .target = target, .optimize = optimize });
 
     const zap = b.addModule("zap", .{
         .root_source_file = b.path("src/zap.zig"),
